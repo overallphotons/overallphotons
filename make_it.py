@@ -19,7 +19,7 @@ R('aria-label="Main"', 'aria-label="Menu principale"')
 R('data-v="projects">Projects</a>', 'data-v="projects">Progetti</a>')
 R('data-v="current">Current project</a>', 'data-v="current">Progetto in corso</a>')
 R('data-v="news">News</a>', 'data-v="news">Notizie</a>')
-R('data-v="join">Join us</a>', 'data-v="join">Partecipa</a>')
+R('data-v="join">Contact us</a>', 'data-v="join">Contattaci</a>')
 
 # ---------- home: hero ----------
 R('alt="Overall Photons logo"', 'alt="Logo di Overall Photons"')
@@ -105,8 +105,8 @@ R('aria-label="${live.name}, data so far"', 'aria-label="${live.name}, dati racc
 R('style="justify-self:start">How to contribute</a>', 'style="justify-self:start">Come contribuire</a>')
 R('<span>Total</span>', '<span>Totale</span>')
 R('<h2>Latest news</h2><a class="btn" href="#news">All news</a>', '<h2>Ultime notizie</h2><a class="btn" href="#news">Tutte le notizie</a>')
-R('<h2>Join us</h2>\n      <p class="lead">Whatever your equipment and wherever your sky, there is a place for your photons. Tell us what you use and where you image from: we will add you to the current or the next project and send you the imaging plan.</p>',
-  '<h2>Unisciti a noi</h2>\n      <p class="lead">Qualunque sia la tua attrezzatura e ovunque sia il tuo cielo, c\'è posto per i tuoi fotoni. Raccontaci cosa usi e da dove riprendi: ti aggiungeremo al progetto in corso o al prossimo e ti invieremo il piano di ripresa.</p>')
+R('<h2>Join the Collective</h2>\n      <p class="lead">Whatever your equipment and wherever your sky, there is a place for your photons. Tell us what you use and where you image from: we will add you to the current or the next project and send you the imaging plan.</p>',
+  '<h2>Unisciti al collettivo</h2>\n      <p class="lead">Qualunque sia la tua attrezzatura e ovunque sia il tuo cielo, c\'è posto per i tuoi fotoni. Raccontaci cosa usi e da dove riprendi: ti aggiungeremo al progetto in corso o al prossimo e ti invieremo il piano di ripresa.</p>')
 R('<p style="margin:0 0 8px">Write to <strong>', '<p style="margin:0 0 8px">Scrivi a <strong>')
 R('Include your telescope or lens, camera, mount and filters.', 'Indica telescopio o obiettivo, camera, montatura e filtri.')
 R('Follow our projects on Instagram:', 'Segui i nostri progetti su Instagram:')
@@ -286,7 +286,7 @@ R('<summary>Can I use or share an image from this website?</summary><p>Not witho
   "<summary>Posso usare o condividere un'immagine del sito?</summary><p>Non senza consenso scritto. Puoi condividere il link a una pagina del sito. Per qualsiasi altro uso consulta <a href=\"#image-use\">Uso delle immagini</a> e scrivi a overallphotons@gmail.com.</p>")
 
 # ---------- join page ----------
-R('font-weight:900">Join us</h1>', 'font-weight:900">Partecipa</h1>')
+R('font-weight:900">Contact us</h1>', 'font-weight:900">Contattaci</h1>')
 R('Whatever your equipment and wherever your sky, there is a place for your photons. Get in touch through any of these channels: the WhatsApp group is where members coordinate projects night by night.',
   "Qualunque sia la tua attrezzatura e ovunque sia il tuo cielo, c'è posto per i tuoi fotoni. Contattaci su uno di questi canali: il gruppo WhatsApp è dove i membri coordinano i progetti notte per notte.")
 R('<h2>How to join</h2>', '<h2>Come partecipare</h2>')
@@ -294,8 +294,8 @@ R('<h3>Say hello</h3><p>Write to us by email or on social media, or ask to join 
   '<h3>Presentati</h3><p>Scrivici via email o sui social, oppure chiedi di entrare nel gruppo WhatsApp.</p>')
 R('<h3>Tell us about your setup</h3><p>So we can see which targets suit your gear and your sky.</p><div class="need"><span>Telescope or lens</span><span>Camera</span><span>Mount</span><span>Filters</span><span>Where you image from</span></div>',
   '<h3>Raccontaci il tuo setup</h3><p>Così vediamo quali soggetti sono adatti alla tua attrezzatura e al tuo cielo.</p><div class="need"><span>Telescopio o obiettivo</span><span>Camera</span><span>Montatura</span><span>Filtri</span><span>Da dove riprendi</span></div>')
-R('<h3>Get the imaging plan</h3><p>Coordinates, field of view, filters and exposure times for the current project, and how to send your frames through our data-sharing app.</p>',
-  '<h3>Ricevi il piano di ripresa</h3><p>Coordinate, FOV, filtri e tempi di posa del progetto in corso, e come inviare i tuoi frame tramite la nostra app di data sharing.</p>')
+R('<h3>Request the imaging plan</h3><p>Coordinates, field of view and filters for the current project, and how to send your frames through our data-sharing app, or follow the instructions on the <a href="#current">current project</a> page.</p>',
+  '<h3>Richiedi il piano di ripresa</h3><p>Coordinate, FOV, filtri del progetto in corso, e come inviare i tuoi frame tramite la nostra app di data sharing, oppure segui le istruzioni nella pagina <a href="#current">progetto in corso</a>.</p>')
 R('<h3>Start capturing photons</h3><p>Every clear night counts. Your name will be on the final image.</p>',
   "<h3>Inizia a raccogliere fotoni</h3><p>Ogni notte serena conta. Il tuo nome sarà sull'immagine finale.</p>")
 R("{n:'Facebook',v:'Overall Photons on Facebook'", "{n:'Facebook',v:'Overall Photons su Facebook'")
@@ -544,7 +544,7 @@ R('Frame the target on the <b>centre coordinates</b> above, with the sensor rota
 R('<b>M1, Crab Nebula:</b> shoot S, H, O and LRGB, or HO and RGB with a one-shot colour camera. The target is small, so choose nights with good seeing and accurate focus.', '<b>M1, Nebulosa Granchio:</b> riprendi con S, H, O e LRGB, oppure con HO e RGB con una camera a colori one-shot. Il soggetto è piccolo, quindi scegli notti con buon seeing e messa a fuoco accurata.')
 R('<b>M45, Pleiades:</b> shoot H and LRGB, or RGB with a one-shot colour camera. Capture LRGB only from dark skies (Bortle 1 to 4), because the faint dust is strongly affected by light pollution.', '<b>M45, Pleiadi:</b> riprendi con H e LRGB, oppure con RGB con una camera a colori one-shot. Riprendi LRGB solo da cieli bui (Bortle da 1 a 4), perché la polvere sottile è molto sensibile alla luce artificiale del cielo.')
 R('Hours are optional but highly recommended. M1: at least 10 h in SHO and/or LRGB from Bortle 1 to 5 skies, or 15 h in S, H, O from Bortle 6 to 9. M45: at least 10 h in H and/or LRGB from Bortle 1 to 4, or 15 h in H from Bortle 5 to 9.', 'Le ore sono facoltative ma molto consigliate. M1: almeno 10 h in SHO e/o LRGB da cieli Bortle da 1 a 5, oppure 15 h in S, H, O da cieli Bortle da 6 a 9. M45: almeno 10 h in H e/o LRGB da cieli Bortle da 1 a 4, oppure 15 h in H da cieli Bortle da 5 a 9.')
-R('Send the masters of each acquisition session, separately for each target, with the exposure and number of lights for each filter, to <b>overallphotons@gmail.com</b> via SwissTransfer (up to 50 GB), Google Drive, Dropbox or as you prefer.', 'Invia i master di ogni sessione di ripresa, separati per ciascun soggetto, con il tempo di posa e il numero di light per ogni filtro, a <b>overallphotons@gmail.com</b> tramite SwissTransfer (fino a 50 GB), Google Drive, Dropbox o come preferisci.')
+R('Send the masters of each acquisition session (not the single frames, they would be too heavy to send!!!), separately for each target, to <b>overallphotons@gmail.com</b> via SwissTransfer, Google Drive, Dropbox or as you prefer.', 'Invia i master di ogni sessione di ripresa (no i singoli frame, sarebbero troppo pesanti da inviare!!!), separati per ciascun soggetto, a <b>overallphotons@gmail.com</b> tramite SwissTransfer, Google Drive, Dropbox o come preferisci.')
 R('Include your name and surname, email, telescope, camera, filters, approximate location, Bortle scale and, optionally, your Facebook, Instagram and AstroBin profiles.', 'Indica nome e cognome, email, telescopio, camera, filtri, località approssimativa, scala Bortle e, facoltativamente, i profili Facebook, Instagram e AstroBin.')
 R('Deadline for data submission: <b>February 28, 2027</b>. It may change based on the data obtained and on the weather.', 'Scadenza per la consegna dei dati: <b>28 febbraio 2027</b>. Può cambiare in base ai dati ottenuti e al meteo.')
 R('Once all masters are integrated, you receive a download link for the cumulative datasets. Process them as you like, include the Overall Photons logo and credit and tag all participants when you share.', 'Quando tutti i master saranno integrati riceverai un link per scaricare i dataset cumulativi. Elaborali come preferisci, inserisci il logo di Overall Photons e cita e tagga tutti i partecipanti quando condividi.')
@@ -555,20 +555,32 @@ R('{date:\'2026-12-12\',tag:\'Press\',title:\'Project #7 is an AstroBin Top Pick
 
 
 # ---------- project 9 static page ----------
-R('<dt>Centre</dt><dd>RA ${t.ra}, Dec ${t.dec}</dd><dt>Framing</dt><dd>${t.fov}</dd><dt>Recommended hours</dt>', '<dt>Centro</dt><dd>AR ${t.ra}, Dec ${t.dec}</dd><dt>Inquadratura</dt><dd>${t.fov}</dd><dt>Ore consigliate</dt>')
+R('<dt>Centre</dt><dd>RA ${t.ra}, Dec ${t.dec} (J2000)</dd><dt>Framing</dt><dd>${t.fov}</dd><dt>Sensor rotation</dt><dd>0° (±3°)</dd><dt>Recommended hours</dt>', '<dt>Centro</dt><dd>AR ${t.ra}, Dec ${t.dec} (J2000)</dd><dt>Inquadratura</dt><dd>${t.fov}</dd><dt>Rotazione sensore</dt><dd>0° (±3°)</dd><dt>Ore consigliate</dt>')
 R('<th>Filter</th><th class="num">Goal</th>', '<th>Filtro</th><th class="num">Obiettivo</th>')
 R('<td><b>Total</b></td>', '<td><b>Totale</b></td>')
 R('<h2>How to take part</h2>', '<h2>Come partecipare</h2>')
-R('Join the collective', 'Unisciti al collettivo'),
+R('Join us</a>', 'Partecipa</a>'),
 R('Recruitment open', 'Iscrizioni aperte')
 R('style="justify-self:start">How to take part</a>', 'style="justify-self:start">Come partecipare</a>')
 R("fov:'0.6° × 0.4° to 0.9° × 0.6°'", "fov:'da 0.6° × 0.4° a 0.9° × 0.6°'")
 R("fov:'3.2° × 2.3° to 4.3° × 3.0°'", "fov:'da 3.2° × 2.3° a 4.3° × 3.0°'")
-R("name:'Crab Nebula · NGC 1952'", "name:'Nebulosa Granchio · NGC 1952'")
-R("name:'Pleiades · Seven Sisters'", "name:'Pleiadi · Sette Sorelle'")
+R("name:'Crab Nebula'", "name:'Nebulosa Granchio'")
+R("name:'Pleiades'", "name:'Pleiadi'")
 R("bortle:'Bortle 1 to 5: at least 10 h in SHO and/or LRGB (HO or RGB for one-shot colour). Bortle 6 to 9: at least 15 h in S, H, O (HO for one-shot colour).'", "bortle:'Bortle da 1 a 5: almeno 10 h in SHO e/o LRGB (HO o RGB per camere one-shot). Bortle da 6 a 9: almeno 15 h in S, H, O (HO per camere one-shot).'")
 R("bortle:'Bortle 1 to 4: at least 10 h in H and/or LRGB (RGB for one-shot colour). Bortle 5 to 9: at least 15 h in H.'", "bortle:'Bortle da 1 a 4: almeno 10 h in H e/o LRGB (RGB per camere one-shot). Bortle da 5 a 9: almeno 15 h in H.'")
 R("name:'The Crab & the Seven Sisters'", "name:'Il Granchio e le Sette Sorelle'")
+R('"Prepare single files, without grouping them into folders or compressed (.zip) files."', '"Prepara i file singoli, senza raggrupparli in cartelle o file compressi (.zip)."')
+R('"Open www.swisstransfer.com or click the SEND YOUR DATA button below. No account is needed."', '"Apri www.swisstransfer.com o clicca il pulsante sotto INVIA I TUOI DATI. Non serve un account."')
+R('"Add your files by dragging them into the area, or with the select button."', '"Aggiungi i file trascinandoli nell\'area indicata o con il pulsante di selezione."')
+R('"Choose sending by EMAIL."', '"Scegli l\'invio via EMAIL."')
+R('"In the recipient field, enter: overallphotons@gmail.com"', '"Nel campo del destinatario inserisci: overallphotons@gmail.com"')
+R('"Write your technical details (telescope, camera, filters, number of subs, location and contacts: email, Facebook, Instagram, AstroBin) in the message box, or also upload a .txt file with the same information."', '"Scrivi i dati tecnici (telescopio, camera, filtri, numero pose, luogo e contatti email, Facebook, Instagram, astrobin) nel box per il messaggio, oppure carica anche un file .txt con le stesse informazioni."')
+R('"If asked, enter the confirmation code received by email."', '"Se richiesto, inserisci il codice di conferma ricevuto via email."')
+R('"Send."', '"Invia."')
+R('Send your data</a>', 'Invia i tuoi dati</a>')
+R('Ask us a question</a>', 'Fai una domanda</a>')
+R('alt="Framing example for ${t.code}"', 'alt="Esempio di inquadratura per ${t.code}"')
+R('Deadline: ${live.cur.dead}', 'Scadenza: ${live.cur.dead}')
 open('it.html', 'w', encoding='utf-8').write(s)
 if missing:
     print('NOT FOUND (ok if the text was removed from the site):'); print('\n'.join(missing))
