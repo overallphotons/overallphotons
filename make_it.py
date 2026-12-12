@@ -34,8 +34,8 @@ R('<span><b id="aN">0</b> frames stacked</span><span><b id="aT">8</b> telescopes
   '<span><b id="aN">0</b> pose sommate</span><span><b id="aT">8</b> telescopi, <b id="aC">8</b> paesi</span><span>Il rumore cala man mano che si sommano migliaia di pose</span>')
 
 # ---------- home: stats ----------
-R("[[nf(H),'hours of integration'],[nf(F),'single frames stacked'],[nf(people),'imagers in '+countries+' countries'],[nf(RP.filter(p=>!p.cur).length),'images completed']]",
-  "[[nf(H),'ore di integrazione'],[nf(F),'pose singole sommate'],[nf(people),'astrofotografi in '+countries+' paesi'],[nf(RP.filter(p=>!p.cur).length),'immagini completate']]")
+R("[[nf(Math.round(H/500)*500)+'+','hours of integration'],[nf(Math.round(F/1000)*1000)+'+','single frames stacked'],[nf(people),'imagers in '+countries+' countries'],[nf(RP.filter(p=>!p.cur).length),'images completed']]",
+  "[[nf(Math.round(H/500)*500)+'+','ore di integrazione'],[nf(Math.round(F/1000)*1000)+'+','pose singole sommate'],[nf(people),'astrofotografi in '+countries+' paesi'],[nf(RP.filter(p=>!p.cur).length),'immagini completate']]")
 
 # ---------- home: different way ----------
 R('<h2>A different way to do astrophotography</h2>', '<h2>Un altro modo di fare astrofotografia</h2>')
@@ -524,6 +524,13 @@ R("Project #7 of Overall Photons: The CTA 1 \"Composite\" Supernova Remnant in C
 R("con:'Cepheus',when:'May – Jul 2026'", "con:'Cefeo',when:'mag – lug 2026'")
 R("cmpL:['With stars','Starless']", "cmpL:['Con stelle','Senza stelle']")
 s = s.replace('"rg": "Catalonia"', '"rg": "Catalogna"').replace('"rg": "Bavaria"', '"rg": "Baviera"').replace('"co": "Germany"', '"co": "Germania"')
+
+# ---------- OP8 Bat and Squid (real) ----------
+R("Project #8 of Overall Photons: The Bat and the Squid: A Cosmic Encounter, the Squid Nebula (Ou4) and the Flying Bat Nebula (Sh2-129) in Cepheus. Imaged by 14 astrophotographers from 8 countries for a total of 531 hours. Drag the slider to compare the version with stars and the starless one.", "Progetto n. 8 di Overall Photons: The Bat and the Squid: A Cosmic Encounter, la Nebulosa Squid (Ou4) e la Nebulosa Pipistrello volante (Sh2-129) in Cefeo. Ripreso da 14 astrofotografi di 8 paesi per un totale di 531 ore. Trascina il cursore per confrontare la versione con stelle e quella senza stelle.")
+R("con:'Cepheus',when:'Sep – Nov 2026'", "con:'Cefeo',when:'set – nov 2026'")
+R("cmpL:['With stars','Starless']", "cmpL:['Con stelle','Senza stelle']")
+R("['Hα/OIII dual-band',3281,273.4]", "['Duale Hα/OIII',3281,273.4]")
+s = s.replace('"rg": "Istria"', '"rg": "Istria"').replace('"co": "Croatia"', '"co": "Croazia"').replace('"co": "Netherlands"', '"co": "Paesi Bassi"').replace('"rg": "North Holland"', '"rg": "Olanda Settentrionale"').replace('"rg": "Lincolnshire"', '"rg": "Lincolnshire"').replace('"co": "United Kingdom"', '"co": "Regno Unito"').replace('"rg": "Andalusia"', '"rg": "Andalusia"')
 
 # ---------- locale ----------
 s = s.replace("'en-GB'", "'it-IT'")
