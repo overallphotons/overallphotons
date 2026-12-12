@@ -23,9 +23,9 @@ R('data-v="join">Join us</a>', 'data-v="join">Partecipa</a>')
 
 # ---------- home: hero ----------
 R('alt="Overall Photons logo"', 'alt="Logo di Overall Photons"')
-R('<p class="tagline">Deepsky collective projects</p>', '<p class="tagline">Progetti collettivi di fotografia deep sky</p>')
-R('A collective astrophotography project that brings together astrophotographers from all around the world. We combine our data to create master images with hundreds of hours of integration, far deeper than any of us could capture alone.',
-  'Un progetto di astrofotografia collettiva che riunisce astrofotografi da tutto il mondo. Uniamo i nostri dati per creare immagini con centinaia di ore di integrazione, molto più profonde di quanto ognuno di noi potrebbe ottenere da solo.')
+R('<p class="tagline">One universe. Many skies.<br>One collective vision.</p>', '<p class="tagline">Un universo. Mille cieli.<br>Una visione collettiva.</p>')
+R('An international deep-sky collective combining photons captured across the world to reveal details no single astrophotographer could capture alone.',
+  'Un collettivo deep-sky internazionale che unisce i fotoni catturati in tutto il mondo per rivelare dettagli che nessun singolo astrofotografo potrebbe catturare da solo.')
 R('<a class="btn main" href="#current">Current project</a><a class="btn" href="#projects">See the projects</a>',
   '<a class="btn main" href="#current">Progetto in corso</a><a class="btn" href="#projects">Guarda i progetti</a>')
 R('aria-label="Telescopes around the world send their exposures, which merge into one deep image"',
@@ -61,8 +61,6 @@ R('<b role="rowheader">Result</b><span role="cell">An image on one hard drive</s
 R('<h2>Anyone can participate</h2>', '<h2>Chiunque può partecipare</h2>')
 R('Astrophotography rewards patience: the more light you collect, the fainter the detail you can reveal. Alone, we are limited by clear nights, light pollution and equipment. Together, those limits add up in our favour.',
   "L'astrofotografia premia la pazienza: più luce raccogli, più dettagli deboli puoi rivelare. Da soli siamo limitati dalle notti serene, dall'inquinamento luminoso e dall'attrezzatura. Insieme, quei limiti si sommano a nostro favore.")
-R('<blockquote>When we share our photons, we reveal the universe beyond limits.</blockquote><figcaption>Veyra, cosmic explorer of Overall Photons</figcaption>',
-  "<blockquote>Quando condividiamo i nostri fotoni, riveliamo l'universo oltre ogni limite.</blockquote><figcaption>Veyra, esploratrice cosmica di Overall Photons</figcaption>")
 R('<h3>Any equipment</h3><p>From a DSLR on a tracker to professional setups and remote observatories.</p>',
   '<h3>Qualsiasi attrezzatura</h3><p>Da una reflex su un inseguitore a setup professionali e osservatori remoti.</p>')
 R('<h3>Any sky</h3><p>From your backyard in the city to the darkest sites. Cloudy here, clear somewhere else.</p>',
@@ -104,7 +102,6 @@ R("${shown.length} site${shown.length===1?'':'s'} shown${out?`, plus ${out} outs
 # ---------- home: teaser, news, join ----------
 R('<h2>In progress now</h2><a class="btn" href="#current">Project details</a>', '<h2>In corso ora</h2><a class="btn" href="#current">Dettagli del progetto</a>')
 R('aria-label="${live.name}, data so far"', 'aria-label="${live.name}, dati raccolti finora"')
-R("${TY[live.type]} in ${live.con}, ${live.when}. ${live.m} imagers so far.", "${TY[live.type]} nella costellazione ${live.con}, ${live.when}. ${live.m} astrofotografi finora.")
 R('style="justify-self:start">How to contribute</a>', 'style="justify-self:start">Come contribuire</a>')
 R('<span>Total</span>', '<span>Totale</span>')
 R('<h2>Latest news</h2><a class="btn" href="#news">All news</a>', '<h2>Ultime notizie</h2><a class="btn" href="#news">Tutte le notizie</a>')
@@ -133,7 +130,7 @@ R('Except for the supernova remnant, projects, members and figures are sample co
 R("<span><b>${nf(p.h)} h</b> integration</span><span><b>${p.m}</b> imagers</span>`:'<span>Data to confirm</span>'",
   "<span><b>${nf(p.h)} h</b> di integrazione</span><span><b>${p.m}</b> astrofotografi</span>`:'<span>Dati da confermare</span>'")
 R('<span class="tag feat">Featured in ${', '<span class="tag feat">Citato da ${')
-R("<span class=\"sub\">${p.code}, ${TY[p.type]} in ${p.con}</span>", "<span class=\"sub\">${p.code}, ${TY[p.type]} nella costellazione ${p.con}</span>")
+R("${p.static?p.tgt:p.code+', '+TY[p.type]+' in '+p.con}", "${p.static?p.tgt:p.code+', '+TY[p.type]+' nella costellazione '+p.con}")
 
 # ---------- project data ----------
 R("TY={galaxy:'Galaxy',nebula:'Nebula',cluster:'Star cluster',", "TY={galaxy:'Galassia',nebula:'Nebulosa',cluster:'Ammasso stellare',")
@@ -209,15 +206,11 @@ R('aria-label="Current project, data so far"', 'aria-label="Progetto in corso, d
 R("<p class=\"sub\">${live.m} imagers have contributed ${nf(live.f)} frames. ${tot[1]-tot[0]} hours still needed before the deadline of ${c.dead}.</p>",
   "<p class=\"sub\">${live.m} astrofotografi hanno fornito ${nf(live.f)} pose. Servono ancora ${tot[1]-tot[0]} ore entro la scadenza del ${c.dead}.</p>")
 R('<h2 style="font-size:24px;margin:24px 0 12px">Featured in</h2>', '<h2 style="font-size:24px;margin:24px 0 12px">Ne hanno parlato</h2>')
-R("<h2>Imaging plan</h2><dl class=\"specs\"><dt>Target</dt><dd>${live.code}, ${TY[live.type].toLowerCase()} in ${live.con}</dd><dt>Centre</dt><dd>RA ${c.ra}, Dec ${c.dec}</dd><dt>Framing</dt><dd>${c.fov}</dd><dt>Filters</dt><dd>${live.filt}</dd><dt>Sub-exposure</dt><dd>${c.sub}</dd><dt>Deadline</dt>",
-  "<h2>Piano di ripresa</h2><dl class=\"specs\"><dt>Soggetto</dt><dd>${live.code}, ${TY[live.type].toLowerCase()} nella costellazione ${live.con}</dd><dt>Centro</dt><dd>AR ${c.ra}, Dec ${c.dec}</dd><dt>Inquadratura</dt><dd>${c.fov}</dd><dt>Filtri</dt><dd>${live.filt}</dd><dt>Posa singola</dt><dd>${c.sub}</dd><dt>Scadenza</dt>")
-R("<h2>How to contribute</h2><ol class=\"todo\"><li>Frame the target on the <b>centre coordinates</b> above.</li><li>Shoot with <b>${live.filt}</b>, ${c.sub} per frame.</li><li>Take ${c.cal}.</li><li>Send everything through ${c.upload}, keeping each night separate.</li></ol>",
-  "<h2>Come contribuire</h2><ol class=\"todo\"><li>Inquadra il soggetto sulle <b>coordinate del centro</b> indicate sopra.</li><li>Riprendi con <b>${live.filt}</b>, ${c.sub} per posa.</li><li>Fai ${c.cal}.</li><li>Invia tutto tramite ${c.upload}, tenendo separata ogni notte.</li></ol>")
 R("id=\"curLab\" style=\"margin-top:16px\">View image with labels</button><p class=\"rights\" style=\"margin-top:16px\">© Overall Photons. All rights reserved. <a href=\"#image-use\">Image use</a></p>",
   "id=\"curLab\" style=\"margin-top:16px\">Guarda l&#39;immagine con le didascalie</button><p class=\"rights\" style=\"margin-top:16px\">© Overall Photons. Tutti i diritti riservati. <a href=\"#image-use\">Uso delle immagini</a></p>")
 
 # ---------- dialog ----------
-R('aria-label="Close">×</button>', 'aria-label="Chiudi">×</button>')
+R('<a class="btn pjback" href="#projects">← All projects</a>', '<a class="btn pjback" href="#projects">← Tutti i progetti</a>')
 R('aria-label="Project image"', 'aria-label="Immagine del progetto"')
 R('type="button">Hide labels</button>', 'type="button">Nascondi didascalie</button>')
 R("labOn?'Hide labels':'Show labels'", "labOn?'Nascondi didascalie':'Mostra didascalie'")
@@ -291,7 +284,6 @@ R('<summary>Who owns the images?</summary><p>Single frames remain the property o
   '<summary>Di chi sono le immagini?</summary><p>Le singole pose restano di proprietà dei membri che le hanno riprese. Le immagini finali sono © Overall Photons, tutti i diritti riservati. I membri possono mostrare nel proprio portfolio i progetti a cui hanno partecipato, citando Overall Photons.</p>')
 R('<summary>Can I use or share an image from this website?</summary><p>Not without written consent. You may share a link to a page of this website. For any other use, see <a href="#image-use">Image use</a> and write to overallphotons@gmail.com.</p>',
   "<summary>Posso usare o condividere un'immagine del sito?</summary><p>Non senza consenso scritto. Puoi condividere il link a una pagina del sito. Per qualsiasi altro uso consulta <a href=\"#image-use\">Uso delle immagini</a> e scrivi a overallphotons@gmail.com.</p>")
-R('Draft answers, to be checked by the Overall Photons team.', 'Risposte in bozza, da verificare con il team di Overall Photons.')
 
 # ---------- join page ----------
 R('font-weight:900">Join us</h1>', 'font-weight:900">Partecipa</h1>')
@@ -536,6 +528,47 @@ s = s.replace('"rg": "Istria"', '"rg": "Istria"').replace('"co": "Croatia"', '"c
 s = s.replace("'en-GB'", "'it-IT'")
 s = s.replace("© Overall Photons',w-", "© Overall Photons',w-")
 
+
+# ---------- project 9, press and news additions ----------
+R('${live.tgt}, ${live.when}. ${live.m} imagers so far.', '${live.tgt}, ${live.when}. ${live.m} astrofotografi finora.')
+R("tgt:'Two targets in Taurus: M1 Crab Nebula and M45 Pleiades'", "tgt:'Due soggetti nel Toro: M1 Nebulosa Granchio e M45 Pleiadi'")
+R("con:'Taurus',when:'Dec 2026 – Feb 2027'", "con:'Toro',when:'dic 2026 – feb 2027'")
+R("dead:'February 28, 2027'", "dead:'28 febbraio 2027'")
+R("sub:'the exposure you prefer, e.g. 300 s'", "sub:'la posa che preferisci, ad es. 300 s'")
+R("fov:'M1: 0.6° × 0.4° to 0.9° × 0.6° · M45: 3.2° × 2.3° to 4.3° × 3.0° · sensor rotation 0° (±3°)'", "fov:'M1: da 0.6° × 0.4° a 0.9° × 0.6° · M45: da 3.2° × 2.3° a 4.3° × 3.0° · rotazione del sensore 0° (±3°)'")
+R('Project #9 of Overall Photons: The Crab & the Seven Sisters, two jewels of Taurus. Target A is the Crab Nebula (M1), a supernova remnant with a 600 hour goal in SHO and LRGB. Target B is the Pleiades (M45), an open cluster with reflection nebulae, with a 500 hour goal in H and LRGB. You can contribute to one target or to both, with monochrome or one-shot colour cameras.', 'Progetto n. 9 di Overall Photons: The Crab & the Seven Sisters, due gioielli del Toro. Soggetto A: la Nebulosa Granchio (M1), resto di supernova con obiettivo di 600 ore in SHO e LRGB. Soggetto B: le Pleiadi (M45), ammasso aperto con nebulose a riflessione, con obiettivo di 500 ore in H e LRGB. Puoi contribuire a uno dei due soggetti o a entrambi, con camere monocromatiche o a colori one-shot.')
+R("{outlet:'AAPOD2',what:'Featured image'", "{outlet:'AAPOD2',what:'Immagine in evidenza'")
+R('<h2>Imaging plan</h2><dl class="specs"><dt>Target</dt><dd>${live.tgt}</dd><dt>Centre</dt><dd>RA ${c.ra}, Dec ${c.dec}</dd><dt>Framing</dt><dd>${c.fov}</dd><dt>Filters</dt><dd>${live.filt}</dd><dt>Sub-exposure</dt><dd>${c.sub}</dd><dt>Deadline</dt>', '<h2>Piano di ripresa</h2><dl class="specs"><dt>Soggetto</dt><dd>${live.tgt}</dd><dt>Centro</dt><dd>AR ${c.ra}, Dec ${c.dec}</dd><dt>Inquadratura</dt><dd>${c.fov}</dd><dt>Filtri</dt><dd>${live.filt}</dd><dt>Posa singola</dt><dd>${c.sub}</dd><dt>Scadenza</dt>')
+R('<h2>How to contribute</h2><ol class="todo">${c.steps', '<h2>Come contribuire</h2><ol class="todo">${c.steps')
+R('Frame the target on the <b>centre coordinates</b> above, with the sensor rotation at <b>0° (±3°)</b>. It is crucial for stacking accuracy.', 'Inquadra il soggetto sulle <b>coordinate del centro</b> indicate sopra, con la rotazione del sensore a <b>0° (±3°)</b>. È fondamentale per la precisione con cui le pose vengono sommate.')
+R('<b>M1, Crab Nebula:</b> shoot S, H, O and LRGB, or HO and RGB with a one-shot colour camera. The target is small, so choose nights with good seeing and accurate focus.', '<b>M1, Nebulosa Granchio:</b> riprendi con S, H, O e LRGB, oppure con HO e RGB con una camera a colori one-shot. Il soggetto è piccolo, quindi scegli notti con buon seeing e messa a fuoco accurata.')
+R('<b>M45, Pleiades:</b> shoot H and LRGB, or RGB with a one-shot colour camera. Capture LRGB only from dark skies (Bortle 1 to 4), because the faint dust is strongly affected by light pollution.', '<b>M45, Pleiadi:</b> riprendi con H e LRGB, oppure con RGB con una camera a colori one-shot. Riprendi LRGB solo da cieli bui (Bortle da 1 a 4), perché la polvere sottile è molto sensibile alla luce artificiale del cielo.')
+R('Hours are optional but highly recommended. M1: at least 10 h in SHO and/or LRGB from Bortle 1 to 5 skies, or 15 h in S, H, O from Bortle 6 to 9. M45: at least 10 h in H and/or LRGB from Bortle 1 to 4, or 15 h in H from Bortle 5 to 9.', 'Le ore sono facoltative ma molto consigliate. M1: almeno 10 h in SHO e/o LRGB da cieli Bortle da 1 a 5, oppure 15 h in S, H, O da cieli Bortle da 6 a 9. M45: almeno 10 h in H e/o LRGB da cieli Bortle da 1 a 4, oppure 15 h in H da cieli Bortle da 5 a 9.')
+R('Send the masters of each acquisition session, separately for each target, with the exposure and number of lights for each filter, to <b>overallphotons@gmail.com</b> via SwissTransfer (up to 50 GB), Google Drive, Dropbox or as you prefer.', 'Invia i master di ogni sessione di ripresa, separati per ciascun soggetto, con il tempo di posa e il numero di light per ogni filtro, a <b>overallphotons@gmail.com</b> tramite SwissTransfer (fino a 50 GB), Google Drive, Dropbox o come preferisci.')
+R('Include your name and surname, email, telescope, camera, filters, approximate location, Bortle scale and, optionally, your Facebook, Instagram and AstroBin profiles.', 'Indica nome e cognome, email, telescopio, camera, filtri, località approssimativa, scala Bortle e, facoltativamente, i profili Facebook, Instagram e AstroBin.')
+R('Deadline for data submission: <b>February 28, 2027</b>. It may change based on the data obtained and on the weather.', 'Scadenza per la consegna dei dati: <b>28 febbraio 2027</b>. Può cambiare in base ai dati ottenuti e al meteo.')
+R('Once all masters are integrated, you receive a download link for the cumulative datasets. Process them as you like, include the Overall Photons logo and credit and tag all participants when you share.', 'Quando tutti i master saranno integrati riceverai un link per scaricare i dataset cumulativi. Elaborali come preferisci, inserisci il logo di Overall Photons e cita e tagga tutti i partecipanti quando condividi.')
+R('Official image: each participant sends a 16-bit TIFF without the logo. The community votes, and the most-voted image becomes the official image. Its author has priority for APOD and AstroBin IOTD submissions; other participants may submit theirs 3 weeks later.', 'Immagine ufficiale: ogni partecipante invia un TIFF a 16 bit senza logo. La community vota e la foto più votata diventa quella ufficiale. Il suo autore ha la priorità per APOD e AstroBin IOTD; gli altri possono inviare la propria versione 3 settimane dopo.')
+R("{date:'2026-12-12',tag:'Project',title:'Project #9: The Crab & the Seven Sisters',text:'Our ninth project is open, with two targets in Taurus: the Crab Nebula (M1) and the Pleiades (M45). Send your data for one target or both by 28 February 2027.',link:'#current',cta:'See the project'}", "{date:'2026-12-12',tag:'Progetto',title:'Progetto n. 9: The Crab & the Seven Sisters',text:'Il nostro nono progetto è aperto, con due soggetti nel Toro: la Nebulosa Granchio (M1) e le Pleiadi (M45). Invia i tuoi dati per uno dei due soggetti o per entrambi entro il 28 febbraio 2027.',link:'#current',cta:'Vedi il progetto'}")
+R("{date:'2026-12-12',tag:'Press',title:'Project #8 on AAPOD2 and AstroBin',text:'The Bat and the Squid is featured on AAPOD2, and it is an AstroBin Top Pick.',link:'#projects',cta:'See the project'}", "{date:'2026-12-12',tag:'Stampa',title:'Progetto n. 8 su AAPOD2 e AstroBin',text:'The Bat and the Squid è presentato su AAPOD2 ed è un AstroBin Top Pick.',link:'#projects',cta:'Vedi il progetto'}")
+R('{date:\'2026-12-12\',tag:\'Press\',title:\'Project #7 is an AstroBin Top Pick\',text:\'The CTA 1 "Composite" supernova remnant is now an AstroBin Top Pick.\',link:\'#projects\',cta:\'See the project\'}', '{date:\'2026-12-12\',tag:\'Stampa\',title:\'Progetto n. 7 è un AstroBin Top Pick\',text:\'Il resto di supernova CTA 1 "Composite" è ora un AstroBin Top Pick.\',link:\'#projects\',cta:\'Vedi il progetto\'}')
+
+
+# ---------- project 9 static page ----------
+R('<dt>Centre</dt><dd>RA ${t.ra}, Dec ${t.dec}</dd><dt>Framing</dt><dd>${t.fov}</dd><dt>Recommended hours</dt>', '<dt>Centro</dt><dd>AR ${t.ra}, Dec ${t.dec}</dd><dt>Inquadratura</dt><dd>${t.fov}</dd><dt>Ore consigliate</dt>')
+R('<th>Filter</th><th class="num">Goal</th>', '<th>Filtro</th><th class="num">Obiettivo</th>')
+R('<td><b>Total</b></td>', '<td><b>Totale</b></td>')
+R('<h2>How to take part</h2>', '<h2>Come partecipare</h2>')
+R('Join the collective', 'Unisciti al collettivo'),
+R('Recruitment open', 'Iscrizioni aperte')
+R('style="justify-self:start">How to take part</a>', 'style="justify-self:start">Come partecipare</a>')
+R("fov:'0.6° × 0.4° to 0.9° × 0.6°'", "fov:'da 0.6° × 0.4° a 0.9° × 0.6°'")
+R("fov:'3.2° × 2.3° to 4.3° × 3.0°'", "fov:'da 3.2° × 2.3° a 4.3° × 3.0°'")
+R("name:'Crab Nebula · NGC 1952'", "name:'Nebulosa Granchio · NGC 1952'")
+R("name:'Pleiades · Seven Sisters'", "name:'Pleiadi · Sette Sorelle'")
+R("bortle:'Bortle 1 to 5: at least 10 h in SHO and/or LRGB (HO or RGB for one-shot colour). Bortle 6 to 9: at least 15 h in S, H, O (HO for one-shot colour).'", "bortle:'Bortle da 1 a 5: almeno 10 h in SHO e/o LRGB (HO o RGB per camere one-shot). Bortle da 6 a 9: almeno 15 h in S, H, O (HO per camere one-shot).'")
+R("bortle:'Bortle 1 to 4: at least 10 h in H and/or LRGB (RGB for one-shot colour). Bortle 5 to 9: at least 15 h in H.'", "bortle:'Bortle da 1 a 4: almeno 10 h in H e/o LRGB (RGB per camere one-shot). Bortle da 5 a 9: almeno 15 h in H.'")
+R("name:'The Crab & the Seven Sisters'", "name:'Il Granchio e le Sette Sorelle'")
 open('it.html', 'w', encoding='utf-8').write(s)
 if missing:
     print('NOT FOUND (ok if the text was removed from the site):'); print('\n'.join(missing))
