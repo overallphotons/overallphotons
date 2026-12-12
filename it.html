@@ -787,7 +787,7 @@ const done=P.filter(p=>!p.cur);
 /* stats */
 const RP=P.filter(p=>p.real),H=RP.reduce((a,p)=>a+(p.h||0),0),F=RP.reduce((a,p)=>a+(p.f||0),0),people=new Set(active.flatMap(m=>m.n.split('&').map(x=>x.trim()))).size;
 const countries=new Set(active.map(m=>m.country).filter(Boolean)).size;
-$('stats').innerHTML=[[nf(H),'ore di integrazione'],[nf(F),'pose singole sommate'],[nf(people),'astrofotografi in '+countries+' paesi'],[nf(RP.filter(p=>!p.cur).length),'immagini completate']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+$('stats').innerHTML=[[nf(Math.round(H/500)*500)+'+','ore di integrazione'],[nf(Math.round(F/1000)*1000)+'+','pose singole sommate'],[nf(people),'astrofotografi in '+countries+' paesi'],[nf(RP.filter(p=>!p.cur).length),'immagini completate']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
 
 /* universe background */
 {

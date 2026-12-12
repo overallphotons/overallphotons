@@ -787,7 +787,7 @@ const done=P.filter(p=>!p.cur);
 /* stats */
 const RP=P.filter(p=>p.real),H=RP.reduce((a,p)=>a+(p.h||0),0),F=RP.reduce((a,p)=>a+(p.f||0),0),people=new Set(active.flatMap(m=>m.n.split('&').map(x=>x.trim()))).size;
 const countries=new Set(active.map(m=>m.country).filter(Boolean)).size;
-$('stats').innerHTML=[[nf(H),'hours of integration'],[nf(F),'single frames stacked'],[nf(people),'imagers in '+countries+' countries'],[nf(RP.filter(p=>!p.cur).length),'images completed']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+$('stats').innerHTML=[[nf(Math.round(H/500)*500)+'+','hours of integration'],[nf(Math.round(F/1000)*1000)+'+','single frames stacked'],[nf(people),'imagers in '+countries+' countries'],[nf(RP.filter(p=>!p.cur).length),'images completed']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
 
 /* universe background */
 {
